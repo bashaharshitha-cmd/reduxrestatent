@@ -1,0 +1,201 @@
+/* Menu.css */
+
+.menu-page {
+  padding: 0;
+  background-color: #fffdf9;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  text-align: center;
+}
+
+/* 🔻 Banner Section */
+.menu-banner {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+}
+
+.banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.5); /* dark overlay for contrast */
+}
+
+/* 🔍 Search Bar Centered Over Banner */
+.search-bar {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 70%;
+  max-width: 900px;
+  width: 50vw;
+}
+.search-input {
+  width: 50%; /* occupy half of the space */
+  padding: 12px 20px;
+  margin: 0 auto 20px auto; /* center horizontally */
+  display: block;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 30px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 14px 25px;
+  font-size: 16px;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* 🔘 Filter Buttons */
+.buttons {
+  margin: 20px 0;
+}
+
+.buttons button {
+  margin: 5px;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 20px;
+  background-color: #eee;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.buttons button.active,
+.buttons button:hover {
+  background-color: tomato;
+  color: white;
+}
+
+/* 🧾 Menu Items Grid */
+.menu-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.menu-item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.menu-item:hover {
+  transform: scale(1.05);
+}
+
+.menu-item img {
+  width: 100%;
+  height: 120px;
+  object-fit: contain;
+}
+
+.menu-item h4 {
+  margin: 10px 0 5px;
+}
+
+.menu-item p {
+  margin: 0 0 10px;
+}
+
+.menu-item button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+  background: tomato;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+
+
+.menu-item {
+  background: #fff;
+  padding: 12px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.menu-item:hover {
+  transform: scale(1.05);
+}
+
+.menu-item img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.menu-item h4 {
+  margin: 8px 0;
+}
+
+.menu-item p {
+  margin: 4px 0;
+}
+
+.menu-item button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+  background: tomato;
+  color: white;
+  cursor: pointer;
+}
+
+/* Modal styling */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 400px;
+  width: 90%;
+}
+
+.modal-img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.close-btn {
+  margin-top: 10px;
+  padding: 6px 12px;
+  border: none;
+  background: tomato;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
